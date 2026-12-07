@@ -13,9 +13,9 @@ echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]" \
   /etc/apt/sources.list.d/jenkins.list > /dev/null
 
 sudo apt update
-sudo apt install -y Jenkins
-sudo systemctl start Jenkins
-sudo systemctl enable Jenkins
+sudo apt install -y jenkins
+sudo systemctl start jenkins
+sudo systemctl enable jenkins
 sudo systemctl status jenkins
 
 
